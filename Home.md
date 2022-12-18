@@ -7,3 +7,7 @@ This Origins addon equalizes that aspect of the game by making it possible for m
 
 ## Additions
 ExtraDE Origins Addon makes it possible to add the [Extra Damage Enchantments](https://github.com/Provismet/Extra-Damage-Enchantments) entity groups to your Origin.
+
+Check the [list of implemented powers](https://github.com/Provismet/ExtraDE-Origins-Addon/wiki/Concrete-Powers) to see what you can immediately add to your Origin with no extra work.
+
+If you want to have a condition on your entity group, then read the [definition of the new power type](https://github.com/Provismet/ExtraDE-Origins-Addon/wiki/extrade:entity_group).
