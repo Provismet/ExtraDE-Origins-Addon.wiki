@@ -1,1 +1,1 @@
-Welcome to the ExtraDE-Origins-Addon wiki!
+This is the ExtraDE Origins Addon wiki, here you can find the information required to use this mod in an Origins datapack.
